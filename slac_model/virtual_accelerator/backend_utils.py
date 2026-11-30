@@ -41,13 +41,13 @@ def get_backend_config(simulator: Any) -> dict[str, Any]:
             from lume_bmad.model import LUMEBmadModel
             from slac_model.model_tools.bmad import get_bmad_device_names
             from slac_model.pv_conversion import bmad
-            from slac_model.virtual_accelerator import actions
+            from slac_model.virtual_accelerator import bmad_actions
             
             return {
                 'model_class': LUMEBmadModel,
                 'get_device_names': get_bmad_device_names,
                 'conversion_module': bmad,
-                'actions_module': actions,
+                'actions_module': bmad_actions,
                 'backend_name': 'bmad',
             }
     except ImportError:
